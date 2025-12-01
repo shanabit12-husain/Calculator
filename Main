@@ -1,0 +1,21 @@
+num1=int(input("enter first num: "))
+operator=input("enter operator")
+num2=int(input("enter 2nd num: "))
+if operator=='+':
+    print(num1+num2)
+elif operator=='-':
+    print(num1-num2)
+elif operator=='*':
+    print(num1*num2)
+elif operator=='/':
+    print(num1/num2)
+elif operator=='-':
+    print(num1-num2)
+elif operator=='**':
+    print(num1**num2)
+elif operator=='//':
+    print(num1//num2)
+elif operator=='%':
+    print(num1%num2)
+else:
+    print("wrong operator")
